@@ -251,7 +251,7 @@
       border-color: #c5daf8;
     }
 
-    .panel--customer {
+    .panel--user {
       background: var(--amber-tint);
       border-color: #f5e0b3;
     }
@@ -1483,7 +1483,7 @@
         </div>
       </section>
 
-      <section class="slide" data-index="1" data-notes="Front = customer, back = Wix. Many tickets are education, especially static ZIP. Don’t trust the case title.">
+      <section class="slide" data-index="1" data-notes="Front = user, back = Wix. Many tickets are education, especially static ZIP. Don’t trust the case title.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 1 · Slide 1</span>
           <span class="slide__index">1 / 4</span>
@@ -1491,11 +1491,11 @@
         <div class="slide__body">
           <h2>What is Headless?</h2>
           <p class="subtitle">
-            The customer builds what visitors see. Wix runs the store, data, login, and dashboard behind it.
+            The user builds what visitors see. Wix runs the store, data, login, and dashboard behind it.
           </p>
           <div class="duo-panels">
-            <div class="panel panel--customer">
-              <h3>Visitors see (customer’s frontend)</h3>
+            <div class="panel panel--user">
+              <h3>Visitors see (user's frontend)</h3>
               <ul style="font-size:0.86rem;color:var(--ink-soft);margin-left:1rem;line-height:1.45;">
                 <li>HTML, React, Next.js, mobile app, or a ZIP of static pages — whatever they built or uploaded</li>
                 <li>Hosted on <strong>Wix</strong> (ZIP / CLI release) or on <strong>their</strong> host (Vercel, Netlify, own server)</li>
@@ -1555,7 +1555,7 @@
             </div>
             <div class="panel">
               <h3>Self-managed</h3>
-              <p style="font-size:0.88rem;color:var(--ink-soft);margin-bottom:0.4rem;">Customer hosts the website or app (Vercel, AWS, their servers). Wix is the backend only.</p>
+              <p style="font-size:0.88rem;color:var(--ink-soft);margin-bottom:0.4rem;">User hosts the website or app (Vercel, AWS, their servers). Wix is the backend only.</p>
               <ul style="font-size:0.86rem;color:var(--ink-soft);margin-left:1rem;">
                 <li>They connect with OAuth + Wix APIs</li>
                 <li>Dashboard and business data stay on Wix</li>
@@ -1640,7 +1640,7 @@
         </header>
         <div class="slide__body">
           <h2>The same loop every time</h2>
-          <p class="subtitle">Human + agent. You approve anything customer-facing or posted to Slack or Jira.</p>
+          <p class="subtitle">Human + agent. You approve anything user-facing or posted to Slack or Jira.</p>
           <div class="flow-wrap">
             <div class="flow-row" role="img" aria-label="Read, route, Cursor, understand, act">
               <span class="flow-node flow-node--you">Read</span>
@@ -1715,7 +1715,7 @@
               <tr>
                 <td>Act</td>
                 <td>Approve only after you read drafts. Then send mail, update status, or post Slack.</td>
-                <td>Drafts customer email and Slack — <strong>never sends</strong> until you approve.</td>
+                <td>Drafts user email and Slack — <strong>never sends</strong> until you approve.</td>
               </tr>
             </tbody>
           </table>
@@ -1732,7 +1732,7 @@
           <div class="rules">
             <div class="rule rule--accent">
               <strong>Merge before you debug</strong>
-              Same customer, same issue, two case numbers? Merge open tickets, then one Cursor thread.
+              Same user, same issue, two case numbers? Merge open tickets, then one Cursor thread.
             </div>
             <div class="rule">
               <strong>IDs before escalation</strong>
@@ -1740,7 +1740,7 @@
             </div>
             <div class="rule">
               <strong>Plain language in email</strong>
-              No Slack channel names, tool names, or internal codes in customer mail.
+              No Slack channel names, tool names, or internal codes in user mail.
             </div>
             <div class="rule rule--accent">
               <strong>One chat per case</strong>
@@ -1750,7 +1750,7 @@
         </div>
       </section>
 
-      <section class="slide" data-index="9" data-notes="If you cannot summarize the agent verdict, do not approve the customer email. Customer reply = new message in SAME chat: Customer replied on CC X — please read and continue.">
+      <section class="slide" data-index="9" data-notes="If you cannot summarize the agent verdict, do not approve the user email. User reply = new message in SAME chat: User replied on CC X — please read and continue.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 2 · Slide 4</span>
           <span class="slide__index">4 / 6</span>
@@ -1762,21 +1762,21 @@
             <h3>Minimum bar before Send or Slack</h3>
             <ol>
               <li><strong>Read the agent’s full reply</strong> — you can explain the verdict in your own words.</li>
-              <li><strong>Read the customer email draft</strong> — accurate, plain language, matches the verdict?</li>
+              <li><strong>Read the user email draft</strong> — accurate, plain language, matches the verdict?</li>
               <li><strong>Read the Slack draft</strong> (if any) — you understand what we are asking engineering.</li>
               <li>Then approve. If anything is unclear, ask the agent to fix the draft first.</li>
             </ol>
           </div>
-          <p class="subtitle" style="margin-bottom:0.5rem;">When the customer writes back</p>
+          <p class="subtitle" style="margin-bottom:0.5rem;">When the user writes back</p>
           <div class="reply-flow">
             <div><b>1. Read</b>New mail in Dynamics — not only the notification.</div>
             <div><b>2. New data?</b> Request IDs, URLs, screenshots, corrections.</div>
-            <div><b>3. Tell the agent</b>“Customer replied on CC … — read the case and continue.” Same chat.</div>
+            <div><b>3. Tell the agent</b>“User replied on CC … — read the case and continue.” Same chat.</div>
           </div>
         </div>
       </section>
 
-      <section class="slide" data-index="10" data-notes="CC Bug: always preview + approve. No Jira key in customer mail until filed. Prode: save channel ID in agent chat. DNS = Domain/DNS route first.">
+      <section class="slide" data-index="10" data-notes="CC Bug: always preview + approve. No Jira key in user mail until filed. Prode: save channel ID in agent chat. DNS = Domain/DNS route first.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 2 · Slide 5</span>
           <span class="slide__index">5 / 6</span>
@@ -1802,7 +1802,7 @@
                 <li>“Should we support this?” / feature not built yet</li>
                 <li>Headless workflow or docs gap — pair with Prode when you need logs/traces</li>
               </ul>
-              <p style="margin-top:0.5rem;color:var(--ink-muted);font-size:0.8rem;"><strong>What to send:</strong> case summary, site type, what customer needs — often leads to Jira / FR.</p>
+              <p style="margin-top:0.5rem;color:var(--ink-muted);font-size:0.8rem;"><strong>What to send:</strong> case summary, site type, what user needs — often leads to Jira / FR.</p>
             </div>
             <div class="channel" style="border-color:#c5d9f5;background:linear-gradient(180deg,#fff 0%, var(--blue-tint) 100%);">
               <p class="when">Jira · after you approve</p>
@@ -1811,7 +1811,7 @@
                 <li><code>platform_bug</code> with repro: request IDs, URLs, timestamps, site type</li>
                 <li>Agent: duplicate search (Jira) → <code>devrel-ccbug</code> preview</li>
                 <li><strong>You approve</strong> before any ticket is created or link opened</li>
-                <li>Tell the customer engineering is tracking it <strong>only after</strong> a ticket exists</li>
+                <li>Tell the user engineering is tracking it <strong>only after</strong> a ticket exists</li>
               </ul>
               <p style="margin-top:0.5rem;color:var(--ink-muted);font-size:0.8rem;"><strong>Not for:</strong> education, missing features (PREX/CCFR), or bugs without evidence.</p>
             </div>
@@ -1838,7 +1838,7 @@
             </div>
             <div class="act act--esc">
               <b>Investigate + escalate</b>
-              <span>Platform bug with evidence → internal thread, then tell customer what happens next.</span>
+              <span>Platform bug with evidence → internal thread, then tell user what happens next.</span>
             </div>
             <div class="act">
               <b>Route away</b>
@@ -1979,7 +1979,7 @@
         </div>
       </section>
 
-      <section class="slide" data-index="16" data-notes="Walk through live board columns so CC knows what ‘running’ vs ‘done’ means. Step 10 may write DevRel auto note on case — still read before customer mail.">
+      <section class="slide" data-index="16" data-notes="Walk through live board columns so CC knows what ‘running’ vs ‘done’ means. Step 10 may write DevRel auto note on case — still read before user mail.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 3 · Slide 4</span>
           <span class="slide__index">4 / 6</span>
@@ -2003,7 +2003,7 @@
             </tbody>
           </table>
           <p class="banner banner--tip">
-            You should see <strong>Findings</strong>, <strong>Verdict</strong>, and <strong>Recommended next step</strong> before any customer draft.
+            You should see <strong>Findings</strong>, <strong>Verdict</strong>, and <strong>Recommended next step</strong> before any user draft.
           </p>
         </div>
       </section>
@@ -2183,12 +2183,12 @@ Do not commit my API key to git.</div>
             <li><strong>Deploy context</strong> — last <code>wix release</code>, ZIP upload, or migration step.</li>
           </ul>
           <p class="banner banner--tip" style="margin-top:0.55rem;">
-            Agent drafts the customer questions; you approve. When they reply: same chat — <strong>“Customer replied — continue.”</strong>
+            Agent drafts the user questions; you approve. When they reply: same chat — <strong>“User replied — continue.”</strong>
           </p>
         </div>
       </section>
 
-      <section class="slide" data-index="24" data-notes="CC Bug needs approval + duplicate search. missing_capability is PREX not Bug. docs_gap: agent may suggest docs fix — no customer panic.">
+      <section class="slide" data-index="24" data-notes="CC Bug needs approval + duplicate search. missing_capability is PREX not Bug. docs_gap: agent may suggest docs fix — no user panic.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 4 · Slide 4</span>
           <span class="slide__index">4 / 4</span>
@@ -2305,7 +2305,7 @@ Do not commit my API key to git.</div>
             <div class="case-phase__meta">
               <span class="case-phase__date">Mon 9 Nov</span>
             </div>
-            <p class="case-phase__headline">First customer email — ask before we guess</p>
+            <p class="case-phase__headline">First user email — ask before we guess</p>
             <div class="case-lanes">
               <div class="case-lane case-lane--you">
                 <label>You</label>
@@ -2317,7 +2317,7 @@ Do not commit my API key to git.</div>
               </div>
               <div class="case-lane">
                 <label>Dynamics</label>
-                Email <strong>Sent</strong> · <strong>Waiting for customer</strong>.
+                Email <strong>Sent</strong> · <strong>Waiting for user</strong>.
               </div>
             </div>
             <p class="case-phase__foot"><strong>Message:</strong> combined tickets into this case · asked for site URL · where images fail · <strong>Editor/Studio vs Headless</strong> → <code>incomplete_repro</code>.</p>
@@ -2335,7 +2335,7 @@ Do not commit my API key to git.</div>
             <div class="case-phase__meta">
               <span class="case-phase__date">Tue 10 Nov</span>
             </div>
-            <p class="case-phase__headline">Customer answered — agent investigated</p>
+            <p class="case-phase__headline">User answered — agent investigated</p>
             <div class="case-lanes">
               <div class="case-lane case-lane--you">
                 <label>You</label>
@@ -2347,7 +2347,7 @@ Do not commit my API key to git.</div>
               </div>
               <div class="case-lane">
                 <label>Dynamics</label>
-                No new customer email — education draft only in chat.
+                No new user email — education draft only in chat.
               </div>
             </div>
             <p class="case-phase__foot"><strong>Finding:</strong> static Headless on <code>laurenwilson.org</code> · <code>expected_behavior</code> (Premium ≠ page editor) · draft walked through editing HTML/assets and <strong>republishing</strong> (not Media Manager / Editor steps).</p>
