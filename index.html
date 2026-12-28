@@ -1640,7 +1640,7 @@
         </header>
         <div class="slide__body">
           <h2>The same loop every time</h2>
-          <p class="subtitle">Human + agent. You approve anything user-facing or posted to Slack or Jira.</p>
+          <p class="subtitle">Human + agent. You approve anything user-facing or posted to Slack. You don't open Jira tickets.</p>
           <div class="flow-wrap">
             <div class="flow-row" role="img" aria-label="Read, route, Cursor, understand, act">
               <span class="flow-node flow-node--you">Read</span>
@@ -1776,7 +1776,7 @@
         </div>
       </section>
 
-      <section class="slide" data-index="10" data-notes="CC Bug: always preview + approve. No Jira key in user mail until filed. Prode: save channel ID in agent chat. DNS = Domain/DNS route first.">
+      <section class="slide" data-index="10" data-notes="CC does not open Jira tickets. platform_bug: agent + Prode say whether it needs a Jira or a Slack question; DevRel files. Prode: save channel ID in agent chat. DNS = Domain/DNS route first.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 2 · Slide 5</span>
           <span class="slide__index">5 / 6</span>
@@ -1805,13 +1805,13 @@
               <p style="margin-top:0.5rem;color:var(--ink-muted);font-size:0.8rem;"><strong>What to send:</strong> case summary, site type, what user needs — often leads to Jira / FR.</p>
             </div>
             <div class="channel" style="border-color:#c5d9f5;background:linear-gradient(180deg,#fff 0%, var(--blue-tint) 100%);">
-              <p class="when">Jira · after you approve</p>
-              <h3>CC Bug</h3>
+              <p class="when">Jira · you don't open one</p>
+              <h3><code>platform_bug</code></h3>
               <ul>
-                <li><code>platform_bug</code> with repro: request IDs, URLs, timestamps, site type</li>
-                <li>Agent: duplicate search (Jira) → <code>devrel-ccbug</code> preview</li>
-                <li><strong>You approve</strong> before any ticket is created or link opened</li>
-                <li>Tell the user engineering is tracking it <strong>only after</strong> a ticket exists</li>
+                <li>Ask the agent: <strong>Jira needed, or a Slack question?</strong></li>
+                <li>Agent checks with Prode and shows the evidence: request IDs, URLs, timestamps, site type</li>
+                <li>Either way you post in Slack. <strong>DevRel opens any Jira</strong>.</li>
+                <li>Tell the user it was passed on <strong>only after</strong> you post</li>
               </ul>
               <p style="margin-top:0.5rem;color:var(--ink-muted);font-size:0.8rem;"><strong>Not for:</strong> education, missing features (PREX/CCFR), or bugs without evidence.</p>
             </div>
@@ -1922,10 +1922,10 @@
             <div class="skill-item"><b>devrel-logs</b><span>Past cases, KB, logging solved work</span></div>
             <div class="skill-item"><b>devrel-fire-console</b><span>Back-office RPCs (site, app, deploy)</span></div>
             <div class="skill-item"><b>devrel-root-cause</b><span>Request ID → Grafana, then RC last resort</span></div>
-            <div class="skill-item"><b>devrel-search-jira</b><span>Duplicate bugs before filing</span></div>
-            <div class="skill-item"><b>devrel-ccbug</b><span>File platform bug (after approval)</span></div>
-            <div class="skill-item"><b>devrel-prex</b><span>Missing capability ticket</span></div>
-            <div class="skill-item"><b>devrel-ccfr</b><span>Feature request</span></div>
+            <div class="skill-item"><b>devrel-search-jira</b><span>Check for known bugs (read only)</span></div>
+            <div class="skill-item"><b>devrel-ccbug</b><span>Installed with the bundle · you don't file</span></div>
+            <div class="skill-item"><b>devrel-prex</b><span>Installed with the bundle · you don't file</span></div>
+            <div class="skill-item"><b>devrel-ccfr</b><span>Installed with the bundle · you don't file</span></div>
           </div>
         </div>
       </section>
@@ -2089,7 +2089,7 @@ Do not commit my API key to git.</div>
         </header>
         <h1 style="font-size:clamp(1.85rem,3.8vw,2.55rem);max-width:15ch;">Issue types</h1>
         <p class="lead">
-          After triage, every Headless ticket gets <strong>one primary label</strong>. It tells you whether to educate, ask, escalate, or file.
+          After triage, every Headless ticket gets <strong>one primary label</strong>. It tells you whether to educate, ask, or escalate.
         </p>
         <div class="agenda">
           <span>1 · Structure</span>
@@ -2103,7 +2103,7 @@ Do not commit my API key to git.</div>
       <section class="slide" data-index="21" data-notes="Memorize the five; docs_gap and business_context exist for DevRel logs but CS can ignore unless agent flags them.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 4 · Slide 1</span>
-          <span class="slide__index">1 / 4</span>
+          <span class="slide__index">1 / 5</span>
         </header>
         <div class="slide__body">
           <h2>Five labels (one primary)</h2>
@@ -2126,12 +2126,12 @@ Do not commit my API key to git.</div>
             </div>
             <div class="class-item class-item--esc">
               <b>platform_bug</b>
-              <span class="class-action">→ Escalate / CC Bug</span>
-              <span class="eg">Wix broken with evidence; duplicate Jira first.</span>
+              <span class="class-action">→ Ask agent: Jira or Slack?</span>
+              <span class="eg">Wix broken with evidence. You don't open the Jira.</span>
             </div>
             <div class="class-item class-item--esc" style="grid-column:1/-1;">
               <b>missing_capability</b>
-              <span class="class-action">→ Explain + PREX / CCFR (after approval)</span>
+              <span class="class-action">→ Explain · flag in Slack if it should be tracked (no PREX / CCFR from you)</span>
               <span class="eg">Not a bug — the product cannot do what they want yet.</span>
             </div>
           </div>
@@ -2141,7 +2141,7 @@ Do not commit my API key to git.</div>
       <section class="slide" data-index="22" data-notes="3000392718 is expected_behavior — ChatGPT ZIP education. Most Headless volume is these two, not engineering.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 4 · Slide 2</span>
-          <span class="slide__index">2 / 4</span>
+          <span class="slide__index">2 / 5</span>
         </header>
         <div class="slide__body">
           <h2>Education vs misconfig</h2>
@@ -2170,7 +2170,7 @@ Do not commit my API key to git.</div>
       <section class="slide" data-index="23" data-notes="Teach numbered ask list in Dynamics — same thread when they reply. Don’t escalate 504 without URL + timestamp + request ID when possible.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 4 · Slide 3</span>
-          <span class="slide__index">3 / 4</span>
+          <span class="slide__index">3 / 5</span>
         </header>
         <div class="slide__body">
           <h2>Incomplete repro</h2>
@@ -2188,10 +2188,10 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide" data-index="24" data-notes="CC Bug needs approval + duplicate search. missing_capability is PREX not Bug. docs_gap: agent may suggest docs fix — no user panic.">
+      <section class="slide" data-index="24" data-notes="No Jira from CC. platform_bug path is on the next slide. missing_capability is a wish, not a bug. docs_gap: agent may suggest docs fix — no user panic.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 4 · Slide 4</span>
-          <span class="slide__index">4 / 4</span>
+          <span class="slide__index">4 / 5</span>
         </header>
         <div class="slide__body">
           <h2>Bug vs missing feature</h2>
@@ -2199,20 +2199,62 @@ Do not commit my API key to git.</div>
           <div class="acts" style="margin-top:0.35rem;">
             <div class="act act--esc">
               <b><code>platform_bug</code></b>
-              <span>Should work but fails with <strong>evidence</strong> (logs, request ID, repro). Search Jira for duplicates → CC Bug only after you approve.</span>
+              <span>Should work but fails with <strong>evidence</strong> (logs, request ID, repro). Agent and Prode say: Jira needed, or a Slack question. You don't file.</span>
             </div>
             <div class="act">
               <b><code>missing_capability</code></b>
-              <span>Valid wish, not broken behavior — PREX / CCFR path. Explain honestly; no fake ETA unless product confirms.</span>
+              <span>Valid wish, not broken behavior. Explain honestly; no fake ETA unless product confirms. Flag in Slack if it should be tracked.</span>
             </div>
           </div>
           <p class="banner banner--warn" style="margin-top:0.5rem;font-size:0.8rem;">
-            <strong>Hosting 5xx</strong> on managed release (<code>wix-site-host</code>) with repro → often <code>platform_bug</code> + Prode / CC Bug (after duplicate search), not education.
+            <strong>Hosting 5xx</strong> on managed release (<code>wix-site-host</code>) with repro → often <code>platform_bug</code>, not education. The agent and Prode decide the next step (next slide).
           </p>
         </div>
       </section>
 
-      <section class="slide slide--cover" data-index="25" data-notes="Part 5: Dynamics + Cursor walkthrough, no Slack escalation. Emphasize approve-before-send. Next demo 3000392718 expected_behavior.">
+      <section class="slide" data-index="25" data-notes="CC never opens Jira tickets (CC Bug, PREX, CCFR), and never lets the agent file one. On platform_bug, ask the agent to check with Prode and say: Jira needed, or a Slack question? Either way the path is Slack; DevRel opens any Jira.">
+        <header class="slide__chrome">
+          <span class="slide__eyebrow">Part 4 · Slide 5</span>
+          <span class="slide__index">5 / 5</span>
+        </header>
+        <div class="slide__body">
+          <h2><code>platform_bug</code>: Jira or Slack?</h2>
+          <p class="subtitle">You don't decide alone and you don't file. The agent and Prode tell you which path fits.</p>
+          <p class="banner banner--warn" style="margin:0.2rem 0 0.6rem;">
+            <strong>Don't open Jira tickets</strong> (CC Bug, PREX, CCFR), and don't approve the agent filing one.
+          </p>
+          <div class="prode-steps">
+            <strong>Ask the agent, in the same case chat</strong>
+            <ol>
+              <li>“This is <code>platform_bug</code>. Check with Prode in the case channel.”</li>
+              <li>“Does this need a Jira, or is it a question we can ask in Slack? Don't file anything.”</li>
+              <li>Read the answer and the evidence. If you can't explain it in one line, ask again.</li>
+            </ol>
+          </div>
+          <div class="channel-cards">
+            <div class="channel">
+              <p class="when">Agent + Prode say: ask in Slack</p>
+              <h3>Question in <code>#wix-headless</code></h3>
+              <ul>
+                <li>Unclear if it's a bug, a known issue, or expected</li>
+                <li>Needs a product or team answer, not a ticket</li>
+                <li>Agent drafts the message → you approve → you post</li>
+              </ul>
+            </div>
+            <div class="channel" style="border-color:#c5d9f5;background:linear-gradient(180deg,#fff 0%, var(--blue-tint) 100%);">
+              <p class="when">Agent + Prode say: needs a Jira</p>
+              <h3>Flag it, don't file it</h3>
+              <ul>
+                <li>Post in <code>#wix-headless</code>: case summary, evidence, “agent recommends a Jira”</li>
+                <li>Evidence: request IDs, URLs, timestamps, site type</li>
+                <li>DevRel opens the Jira. Tell the user it was passed on only after you post.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide slide--cover" data-index="26" data-notes="Part 5: Dynamics + Cursor walkthrough, no Slack escalation. Emphasize approve-before-send. Next demo 3000392718 expected_behavior.">
         <div class="cover-accent" aria-hidden="true"></div>
         <header class="slide__chrome">
           <span class="slide__eyebrow">End of Part 4</span>
@@ -2226,7 +2268,7 @@ Do not commit my API key to git.</div>
       </section>
 
       <!-- Part 5 -->
-      <section class="slide slide--cover" data-index="26" data-notes="Real walkthrough. Transcript cc1fb7c1-5d42-41ba-a1e7-fcc2a52e5367. No Slack/Jira — expected_behavior.">
+      <section class="slide slide--cover" data-index="27" data-notes="Real walkthrough. Transcript cc1fb7c1-5d42-41ba-a1e7-fcc2a52e5367. No Slack/Jira — expected_behavior.">
         <div class="cover-accent" aria-hidden="true"></div>
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5</span>
@@ -2246,7 +2288,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide" data-index="27" data-notes="Read Dynamics emails yourself once — titles lie. Three tickets merged before this story; focus on master 3000392718.">
+      <section class="slide" data-index="28" data-notes="Read Dynamics emails yourself once — titles lie. Three tickets merged before this story; focus on master 3000392718.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Background</span>
           <span class="slide__index">1 / 6</span>
@@ -2266,7 +2308,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide" data-index="28" data-notes="Day 1: merge duplicates before investigation. CS can merge in UI, then one Cursor thread.">
+      <section class="slide" data-index="29" data-notes="Day 1: merge duplicates before investigation. CS can merge in UI, then one Cursor thread.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Flow 1</span>
           <span class="slide__index">2 / 6</span>
@@ -2295,7 +2337,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide" data-index="29" data-notes="Part 4 label here is incomplete_repro. Emphasize what we asked, not how you phrased the approval.">
+      <section class="slide" data-index="30" data-notes="Part 4 label here is incomplete_repro. Emphasize what we asked, not how you phrased the approval.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Flow 2</span>
           <span class="slide__index">3 / 6</span>
@@ -2325,7 +2367,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide" data-index="30" data-notes="Investigation backed expected_behavior — not a title-line guess. Draft stayed in chat until you steered Flow 4.">
+      <section class="slide" data-index="31" data-notes="Investigation backed expected_behavior — not a title-line guess. Draft stayed in chat until you steered Flow 4.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Flow 3</span>
           <span class="slide__index">4 / 6</span>
@@ -2355,7 +2397,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide" data-index="31" data-notes="CS caught wrong Media Manager UI path — key teaching moment. Final email Wed–Thu after doc research.">
+      <section class="slide" data-index="32" data-notes="CS caught wrong Media Manager UI path — key teaching moment. Final email Wed–Thu after doc research.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Flow 4</span>
           <span class="slide__index">5 / 6</span>
@@ -2384,7 +2426,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide" data-index="32" data-notes="Lab: devrel-investigate on case number. Transcript for facilitators only.">
+      <section class="slide" data-index="33" data-notes="Lab: devrel-investigate on case number. Transcript for facilitators only.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Outcome</span>
           <span class="slide__index">6 / 6</span>
@@ -2414,7 +2456,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide slide--cover" data-index="33" data-notes="Part 6: worksheet + optional escalation cases 3000381725 / 3000381330 if time.">
+      <section class="slide slide--cover" data-index="34" data-notes="Part 6: worksheet + optional escalation cases 3000381725 / 3000381330 if time.">
         <div class="cover-accent" aria-hidden="true"></div>
         <header class="slide__chrome">
           <span class="slide__eyebrow">End of Part 5</span>
