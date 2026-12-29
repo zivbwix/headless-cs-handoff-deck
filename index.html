@@ -1460,6 +1460,8 @@
     .case-extra .you-agent-grid ol { font-size: 0.92rem; }
     .case-link { color: inherit; text-decoration: underline; text-decoration-color: var(--blue); text-underline-offset: 0.15em; text-decoration-thickness: 2px; }
     .case-link:hover { color: var(--blue); }
+    .case-ask { border-left: 3px solid var(--amber-line); background: #fffaf0; border-radius: 8px; padding: 0.45rem 0.75rem; margin: 0.25rem 0 0.6rem; font-size: 0.84rem; line-height: 1.42; color: var(--ink-soft); font-style: italic; }
+    .case-ask b { display: block; font-style: normal; font-size: 0.66rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 0.15rem; }
   </style>
 </head>
 <body>
@@ -2278,10 +2280,11 @@ Do not commit my API key to git.</div>
               <span class="case-phase__date">Mon 9 Nov</span>
             </div>
             <p class="case-phase__headline">Merge three open tickets into one thread</p>
+            <div class="case-ask"><b>Lauren asked (three tickets)</b>“I can’t add images on Directing / Plays / Contact. I thought Premium would let me edit like a normal Wix website.”</div>
             <div class="case-lanes">
               <div class="case-lane case-lane--you">
                 <label>You</label>
-                One Cursor chat on master case <strong>3000392718</strong>; approved merge and first reply plan.
+                “Merge new tickets from this user, case 3000392718. And in the main one, craft a reply that asks for more info.”
               </div>
               <div class="case-lane">
                 <label>Agent</label>
@@ -2310,7 +2313,7 @@ Do not commit my API key to git.</div>
             <div class="case-lanes">
               <div class="case-lane case-lane--you">
                 <label>You</label>
-                Reviewed draft and approved send; set case to waiting (no follow).
+                Read the draft: “Don’t mention anything about calls.” Then: “Reply it, set to waiting, don’t follow.”
               </div>
               <div class="case-lane">
                 <label>Agent</label>
@@ -2337,10 +2340,11 @@ Do not commit my API key to git.</div>
               <span class="case-phase__date">Tue 10 Nov</span>
             </div>
             <p class="case-phase__headline">User answered — agent investigated</p>
+            <div class="case-ask"><b>Lauren asked</b>“I built the site with ChatGPT and imported it as a zip file to Wix Headless. I would like to add two more images to the Directing page… There’s no apparent mechanism for me to edit or add to the website. Am I missing something?”</div>
             <div class="case-lanes">
               <div class="case-lane case-lane--you">
                 <label>You</label>
-                Continued the <strong>same</strong> Cursor chat; read her inbound mail in Dynamics yourself.
+                “There is a reply, help.” Same Cursor chat; read her mail in Dynamics yourself.
               </div>
               <div class="case-lane">
                 <label>Agent</label>
@@ -2348,7 +2352,7 @@ Do not commit my API key to git.</div>
               </div>
               <div class="case-lane">
                 <label>Dynamics</label>
-                No new user email — education draft only in chat.
+                Short reply sent: ChatGPT built her front end, Wix is the back office, so there is no Editor.
               </div>
             </div>
             <p class="case-phase__foot"><strong>Finding:</strong> static Headless on <code>laurenwilson.org</code> · <code>expected_behavior</code> (Premium ≠ page editor) · draft walked through editing HTML/assets and <strong>republishing</strong> (not Media Manager / Editor steps).</p>
@@ -2367,10 +2371,11 @@ Do not commit my API key to git.</div>
               <span class="case-phase__date">Wed–Thu 11–12 Nov</span>
             </div>
             <p class="case-phase__headline">Steer content → send the education email</p>
+            <div class="case-ask"><b>Lauren asked (twice)</b>“I would like to speak to a live person… There must be a solution for adding a couple of images from your end.” Then: “Are you a live person? The site was very close to 20MB… How can I upload a new site with additional images?”</div>
             <div class="case-lanes">
               <div class="case-lane case-lane--you">
                 <label>You</label>
-                Corrected product story: Headless drop uses <strong>media APIs / upload guides</strong>, not dashboard Media Manager UI. Adjusted tone, sign-off (<strong>Headless technical team</strong>), scope. Approved send.
+                “Provide her with instructions for her own agent (media APIs).” → “There is a dedicated skill for media in Headless. It cannot be done via back-office UI. Research it.” → “Make it sound human, as she asked.” → fixed the sign-off → “Reply it, set to waiting.”
               </div>
               <div class="case-lane">
                 <label>Agent</label>
@@ -2411,6 +2416,7 @@ Do not commit my API key to git.</div>
               Dataverse merge/send · site evidence · drafts · doc research when steered.
             </div>
           </div>
+          <div class="case-ask" style="margin-top:0.55rem;"><b>Lauren’s last reply</b>“Thank you kindly for sending me these detailed text instructions to use in ChatGPT. It worked like a charm!”</div>
           <p class="case-phase__foot" style="margin-top:0.55rem;"><strong>Replay (facilitators):</strong> Cursor transcript <code>cc1fb7c1-5d42-41ba-a1e7-fcc2a52e5367</code></p>
         </div>
       </section>
