@@ -2467,10 +2467,11 @@ Do not commit my API key to git.</div>
         <div class="slide__body">
           <article class="case-phase">
             <p class="case-phase__headline">Read the case and check the facts</p>
+            <div class="case-ask"><b>Andrea asked (six questions, through the chatbot)</b>1. Can preview be limited to authorized collaborators? 2. Can that be set before upload, and does it cover pages, files and backend? 3. Can a preview be revoked, deleted or set to expire? 4. Does <code>wix preview</code> keep the live site as it is? 5. Does it turn on any backend extensions? 6. Any plan or version requirements?</div>
             <div class="case-lanes">
               <div class="case-lane case-lane--you">
                 <label>You</label>
-                Started one chat with the case number.
+                “3000491949 case.” Just the case number, one chat.
               </div>
               <div class="case-lane">
                 <label>Agent</label>
@@ -2494,6 +2495,7 @@ Do not commit my API key to git.</div>
         <div class="slide__body">
           <article class="case-phase">
             <p class="case-phase__headline">Ask Prode to confirm what the docs don't say</p>
+            <div class="case-ask"><b>Andrea</b>No new message. The docs didn't answer questions 1, 3 and 6 clearly, so you checked with Prode.</div>
             <div class="case-lanes">
               <div class="case-lane case-lane--you">
                 <label>You</label>
@@ -2534,6 +2536,7 @@ Do not commit my API key to git.</div>
                 Email <strong>Sent</strong> · <strong>Waiting for user</strong>.
               </div>
             </div>
+            <p class="case-phase__foot"><strong>Check after sending:</strong> the agent also followed the case without being asked. You unfollowed it in Dynamics and asked: “Why did you follow it without my explicit request?”</p>
           </article>
         </div>
       </section>
@@ -2564,6 +2567,7 @@ Do not commit my API key to git.</div>
               Keep testing on their computer · share preview links only with trusted people · use a separate test project.
             </div>
           </div>
+          <div class="case-ask" style="margin-top:0.55rem;"><b>Andrea’s reply</b>None yet. The case is waiting for the user.</div>
         </div>
       </section>
 
@@ -2592,8 +2596,8 @@ Do not commit my API key to git.</div>
         </header>
         <div class="slide__body">
           <h2>The ticket in one glance</h2>
-          <p class="case-summary-one">A rep's note: the user wants an automation for her quote form, but the form was built with ChatGPT, not Wix Forms. When we followed up, she replied:</p>
-          <p class="case-quote" style="margin-top:0;margin-bottom:0.6rem;">"I am unable to get messages through my Wix account. All form inquiries are going to my email address."</p>
+          <div class="case-ask"><b>She asked, first (rep's note)</b>How to create an automation for her quote form. The rep noted it can't be done because the form was built with ChatGPT, not Wix Forms.</div>
+          <div class="case-ask"><b>She asked, second (reply to our check-in)</b>“Issue has not been resolved. I am unable to get messages through my Wix account. All form inquiries are going to my email address.”</div>
           <dl class="case-bg">
             <dt>Case</dt>
             <dd><strong><a class="case-link" href="https://wixdynprod.crm4.dynamics.com/main.aspx?appid=5dc7a5c3-7785-f011-b4cc-7c1e5261b0bc&amp;pagetype=entityrecord&amp;etn=incident&amp;id=ec875463-52de-f111-84e8-7c1e525fd981" target="_blank" rel="noopener">CC 3000416700</a></strong> · Headless</dd>
@@ -2612,6 +2616,7 @@ Do not commit my API key to git.</div>
         </header>
         <div class="slide__body">
           <h2>First question to the agent</h2>
+          <div class="case-ask"><b>What she wants</b>Quote form inquiries in her Wix account, not only in her email.</div>
           <div class="you-said">
             <b>You</b>
             "The user has a form on her Headless site. Inquiries go to her email. She wants them to go through her Wix account. The form is not Wix Forms, so explain how to get inquiries into Wix's own notifications and messages, if that's even possible."
@@ -2660,6 +2665,7 @@ Do not commit my API key to git.</div>
             <tbody>
               <tr><td>"Draft a message at the user's level. She's new to the Headless idea."</td><td>Plain-language draft: what Headless is for her site, and why the form doesn't reach Wix.</td></tr>
               <tr><td>"Add a full prompt for her AI agent, with the technical details."</td><td>Added a copy-paste prompt for her AI tool.</td></tr>
+              <tr><td>"The code block in the message got cut."</td><td>Showed the prompt again in full.</td></tr>
               <tr><td>"Make the prompt shorter and precise."</td><td>Cut it down to the task.</td></tr>
               <tr><td>"Is that enough? She has many fields and a file field."</td><td>Text fields yes; the file upload needs its own steps.</td></tr>
               <tr><td>"The prompt needs to handle the file field too."</td><td>Added the logo upload and every field by name.</td></tr>
@@ -2680,6 +2686,7 @@ Do not commit my API key to git.</div>
               <tr><th>You asked</th><th>Agent did</th></tr>
             </thead>
             <tbody>
+              <tr><td>"Now craft the full response with the final prompt, end-to-end."</td><td>Full email with the final prompt.</td></tr>
               <tr><td>"Will they get notifications in Wix's own screens too?"</td><td>Yes, once it goes through Wix Forms: Submissions, email alerts, Inbox (check with a test), Wix app, Automations.</td></tr>
               <tr><td>"Add wording that says it, that's what she wants."</td><td>Opened the email with her goal, in her words.</td></tr>
               <tr><td>"Will it be reversible?"</td><td>Yes: the code can switch back, nothing is deleted, only new submissions take the new path.</td></tr>
@@ -2723,6 +2730,7 @@ FIELDS: name, email, phone, zip, product, quantity, customization, message, atta
 4) Test one quote; confirm it in Forms → Submissions.</div>
             </div>
           </div>
+          <div class="case-ask" style="margin-top:0.55rem;"><b>Her reply</b>None yet. The case is waiting for the user.</div>
         </div>
       </section>
 
