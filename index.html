@@ -1643,7 +1643,7 @@
       <section class="slide" data-index="6" data-notes="If not Headless, re-route or merge — don’t burn an hour in the wrong topic.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 2 · Slide 1</span>
-          <span class="slide__index">1 / 5</span>
+          <span class="slide__index">1 / 6</span>
         </header>
         <div class="slide__body">
           <h2>The same loop every time</h2>
@@ -1686,7 +1686,7 @@
       <section class="slide" data-index="7" data-notes="Starter prompt lands in Part 3. Merge and IDs prevent wasted Slack threads.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 2 · Slide 2</span>
-          <span class="slide__index">2 / 5</span>
+          <span class="slide__index">2 / 6</span>
         </header>
         <div class="slide__body">
           <h2>Rules that save time</h2>
@@ -1714,7 +1714,7 @@
       <section class="slide" data-index="8" data-notes="If you cannot summarize the agent verdict, do not approve the user email. User reply = new message in SAME chat: User replied on CC X — please read and continue.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 2 · Slide 3</span>
-          <span class="slide__index">3 / 5</span>
+          <span class="slide__index">3 / 6</span>
         </header>
         <div class="slide__body">
           <h2>Read before you approve</h2>
@@ -1740,7 +1740,7 @@
       <section class="slide" data-index="9" data-notes="CC does not open Jira tickets. platform_bug: agent + Prode say whether it needs a Jira or a Slack question; if a Jira is needed, escalate to PSG / QA / DevRel. Prode: save channel ID in agent chat. DNS = Domain/DNS route first.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 2 · Slide 4</span>
-          <span class="slide__index">4 / 5</span>
+          <span class="slide__index">4 / 6</span>
         </header>
         <div class="slide__body">
           <h2>Escalate with evidence</h2>
@@ -1763,6 +1763,7 @@
                 <li>“Should we support this?” / feature not built yet</li>
                 <li>Headless workflow or docs gap — pair with Prode when you need logs/traces</li>
               </ul>
+              <p style="margin-top:0.35rem;font-size:0.8rem;">Hosting or deployment issue? <code>#velo-backend-as-a-service</code> (next slide).</p>
               <p style="margin-top:0.5rem;color:var(--ink-muted);font-size:0.8rem;"><strong>What to send:</strong> case summary, site type, what user needs — often leads to Jira / FR.</p>
             </div>
             <div class="channel" style="border-color:#c5d9f5;background:linear-gradient(180deg,#fff 0%, var(--blue-tint) 100%);">
@@ -1780,10 +1781,51 @@
         </div>
       </section>
 
-      <section class="slide" data-index="10" data-notes="Many cases end on education or waiting — no Slack. Part 5 shows a full education path.">
+      <section class="slide" data-index="10" data-notes="Pick the channel by what is failing. Product, setup, APIs, migration → #wix-headless. Hosting, deployments, the site not being served → #velo-backend-as-a-service. Examples are real threads from both channels. Not sure: ask the agent; never cross-post.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 2 · Slide 5</span>
-          <span class="slide__index">5 / 5</span>
+          <span class="slide__index">5 / 6</span>
+        </header>
+        <div class="slide__body">
+          <h2>Which Slack channel?</h2>
+          <p class="subtitle">Decide by what is failing: the Headless product, or the hosting that serves the site.</p>
+          <div class="channel-cards">
+            <div class="channel">
+              <p class="when">Headless product · setup · APIs</p>
+              <h3><code>#wix-headless</code></h3>
+              <ul>
+                <li>Headless settings, OAuth and login apps, client secrets</li>
+                <li>Business apps on the site: Stores, Events, Forms, Bookings through the API</li>
+                <li>Editor → Headless migration: stuck, permissions, <code>wix env pull</code></li>
+                <li>ZIP / Drop upload, Edit Frontend, Wix AI</li>
+                <li>Sitemap, SEO, product or event URLs, analytics</li>
+                <li>“Should Headless support this?” and docs gaps</li>
+              </ul>
+              <p style="margin-top:0.5rem;color:var(--ink-muted);font-size:0.8rem;"><strong>Real examples:</strong> collaborator can’t pull env during a migration · product pages missing from a static site’s sitemap.</p>
+            </div>
+            <div class="channel" style="border-color:#c5d9f5;background:linear-gradient(180deg,#fff 0%, var(--blue-tint) 100%);">
+              <p class="when">Wix hosting · runtime · deployments</p>
+              <h3><code>#velo-backend-as-a-service</code></h3>
+              <ul>
+                <li>Site on <code>wix-site-host</code> returns 404, 5xx, or a wrong redirect</li>
+                <li><code>wix release</code> / <code>wix preview</code> reports success but the site isn’t live, or shows old content</li>
+                <li>Removing a preview deployment (users can’t do it themselves)</li>
+                <li>Backend code, server bundles, rate limits, CORS errors from the host</li>
+                <li>Live site down or the domain no longer serves it</li>
+              </ul>
+              <p style="margin-top:0.5rem;color:var(--ink-muted);font-size:0.8rem;"><strong>Real examples:</strong> a page with a space in its URL redirects to a 404 · deleting an old CLI preview that’s still public.</p>
+            </div>
+          </div>
+          <p class="banner banner--tip" style="margin-top:0.6rem;font-size:0.82rem;">
+            Not sure? Ask the agent: <strong>“#wix-headless or #velo-backend-as-a-service?”</strong> Post in one channel only.
+          </p>
+        </div>
+      </section>
+
+      <section class="slide" data-index="11" data-notes="Many cases end on education or waiting — no Slack. Part 5 shows a full education path.">
+        <header class="slide__chrome">
+          <span class="slide__eyebrow">Part 2 · Slide 6</span>
+          <span class="slide__index">6 / 6</span>
         </header>
         <div class="slide__body">
           <h2>“Act” usually means one of these</h2>
@@ -1813,7 +1855,7 @@
       </section>
 
       <!-- Part 3 -->
-      <section class="slide slide--cover" data-index="11" data-notes="CC needs skills + MCPs enabled before first case. Willow SSO: browser reauth when tools fail with 401.">
+      <section class="slide slide--cover" data-index="12" data-notes="CC needs skills + MCPs enabled before first case. Willow SSO: browser reauth when tools fail with 401.">
         <div class="cover-accent" aria-hidden="true"></div>
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 3</span>
@@ -1832,7 +1874,7 @@
         </div>
       </section>
 
-      <section class="slide" data-index="12" data-notes="Slides 2–4 are what gets installed. Slide 5 is human-only; slide 6 is agent. Canonical docs: DevRel AI Setup KB article.">
+      <section class="slide" data-index="13" data-notes="Slides 2–4 are what gets installed. Slide 5 is human-only; slide 6 is agent. Canonical docs: DevRel AI Setup KB article.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 3 · Slide 1</span>
           <span class="slide__index">1 / 6</span>
@@ -1868,7 +1910,7 @@
         </div>
       </section>
 
-      <section class="slide" data-index="13" data-notes="Headless investigations usually start with devrel-investigate; it composes headless-debug, fire-console, root-cause as needed.">
+      <section class="slide" data-index="14" data-notes="Headless investigations usually start with devrel-investigate; it composes headless-debug, fire-console, root-cause as needed.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 3 · Slide 2</span>
           <span class="slide__index">2 / 6</span>
@@ -1891,7 +1933,7 @@
         </div>
       </section>
 
-      <section class="slide" data-index="14" data-notes="MCP names match Cursor Settings. user-production-master is one bundle: Grafana, Trino gap-fill, docs search, root-cause, grid-manager, identity.">
+      <section class="slide" data-index="15" data-notes="MCP names match Cursor Settings. user-production-master is one bundle: Grafana, Trino gap-fill, docs search, root-cause, grid-manager, identity.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 3 · Slide 3</span>
           <span class="slide__index">3 / 6</span>
@@ -1940,7 +1982,7 @@
         </div>
       </section>
 
-      <section class="slide" data-index="15" data-notes="Walk through live board columns so CC knows what ‘running’ vs ‘done’ means. Step 10 may write DevRel auto note on case — still read before user mail.">
+      <section class="slide" data-index="16" data-notes="Walk through live board columns so CC knows what ‘running’ vs ‘done’ means. Step 10 may write DevRel auto note on case — still read before user mail.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 3 · Slide 4</span>
           <span class="slide__index">4 / 6</span>
@@ -1969,7 +2011,7 @@
         </div>
       </section>
 
-      <section class="slide" data-index="16" data-notes="Do not skip manual steps — agent cannot request GitHub access or mint KB keys. Claude Code: same steps, paths in DevRel AI Setup KB article.">
+      <section class="slide" data-index="17" data-notes="Do not skip manual steps — agent cannot request GitHub access or mint KB keys. Claude Code: same steps, paths in DevRel AI Setup KB article.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 3 · Slide 5</span>
           <span class="slide__index">5 / 6</span>
@@ -1993,7 +2035,7 @@
         </div>
       </section>
 
-      <section class="slide slide--prompt-wide" data-index="17" data-notes="Paste YOUR_KB_KEY when agent asks. Agent merges mcp.json — never commit secrets. Verify script in ~/devrel/skills/scripts/.">
+      <section class="slide slide--prompt-wide" data-index="18" data-notes="Paste YOUR_KB_KEY when agent asks. Agent merges mcp.json — never commit secrets. Verify script in ~/devrel/skills/scripts/.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 3 · Slide 6</span>
           <span class="slide__index">6 / 6</span>
@@ -2027,7 +2069,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide slide--cover" data-index="18" data-notes="Part 4 is classification labels. Lab uses 3000392718 after Part 5 demo. Setup verify before lab tickets.">
+      <section class="slide slide--cover" data-index="19" data-notes="Part 4 is classification labels. Lab uses 3000392718 after Part 5 demo. Setup verify before lab tickets.">
         <div class="cover-accent" aria-hidden="true"></div>
         <header class="slide__chrome">
           <span class="slide__eyebrow">End of Part 3</span>
@@ -2042,7 +2084,7 @@ Do not commit my API key to git.</div>
       </section>
 
       <!-- Part 4 -->
-      <section class="slide slide--cover" data-index="19" data-notes="Part 1 = site shape. Part 4 = verdict label after investigation. Agent proposes one primary class — you check it matches the email you approve.">
+      <section class="slide slide--cover" data-index="20" data-notes="Part 1 = site shape. Part 4 = verdict label after investigation. Agent proposes one primary class — you check it matches the email you approve.">
         <div class="cover-accent" aria-hidden="true"></div>
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 4</span>
@@ -2061,7 +2103,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide" data-index="20" data-notes="Memorize the five; docs_gap and business_context exist for DevRel logs but CS can ignore unless agent flags them.">
+      <section class="slide" data-index="21" data-notes="Memorize the five; docs_gap and business_context exist for DevRel logs but CS can ignore unless agent flags them.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 4 · Slide 1</span>
           <span class="slide__index">1 / 5</span>
@@ -2099,7 +2141,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide" data-index="21" data-notes="3000392718 is expected_behavior — ChatGPT ZIP education. Most Headless volume is these two, not engineering.">
+      <section class="slide" data-index="22" data-notes="3000392718 is expected_behavior — ChatGPT ZIP education. Most Headless volume is these two, not engineering.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 4 · Slide 2</span>
           <span class="slide__index">2 / 5</span>
@@ -2128,7 +2170,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide" data-index="22" data-notes="Teach numbered ask list in Dynamics — same thread when they reply. Don’t escalate 504 without URL + timestamp + request ID when possible.">
+      <section class="slide" data-index="23" data-notes="Teach numbered ask list in Dynamics — same thread when they reply. Don’t escalate 504 without URL + timestamp + request ID when possible.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 4 · Slide 3</span>
           <span class="slide__index">3 / 5</span>
@@ -2149,7 +2191,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide" data-index="23" data-notes="No Jira from CC. platform_bug path is on the next slide. missing_capability is a wish, not a bug. docs_gap: agent may suggest docs fix — no user panic.">
+      <section class="slide" data-index="24" data-notes="No Jira from CC. platform_bug path is on the next slide. missing_capability is a wish, not a bug. docs_gap: agent may suggest docs fix — no user panic.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 4 · Slide 4</span>
           <span class="slide__index">4 / 5</span>
@@ -2168,12 +2210,12 @@ Do not commit my API key to git.</div>
             </div>
           </div>
           <p class="banner banner--warn" style="margin-top:0.5rem;font-size:0.8rem;">
-            <strong>Hosting 5xx</strong> on managed release (<code>wix-site-host</code>) with repro → often <code>platform_bug</code>, not education. The agent and Prode decide the next step (next slide).
+            <strong>Hosting 5xx</strong> on managed release (<code>wix-site-host</code>) with repro → often <code>platform_bug</code>, not education. Slack channel: <code>#velo-backend-as-a-service</code>. The agent and Prode decide the next step (next slide).
           </p>
         </div>
       </section>
 
-      <section class="slide" data-index="24" data-notes="CC never opens Jira tickets (CC Bug, PREX, CCFR), and never lets the agent file one. On platform_bug, ask the agent to check with Prode and say: Jira needed, or a Slack question? Slack question: post in #wix-headless. Jira needed: escalate to PSG / QA / DevRel; they open it.">
+      <section class="slide" data-index="25" data-notes="CC never opens Jira tickets (CC Bug, PREX, CCFR), and never lets the agent file one. On platform_bug, ask the agent to check with Prode and say: Jira needed, or a Slack question? Slack question: post in #wix-headless. Jira needed: escalate to PSG / QA / DevRel; they open it.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 4 · Slide 5</span>
           <span class="slide__index">5 / 5</span>
@@ -2195,11 +2237,11 @@ Do not commit my API key to git.</div>
           <div class="channel-cards">
             <div class="channel">
               <p class="when">Agent + Prode say: ask in Slack</p>
-              <h3>Question in <code>#wix-headless</code></h3>
+              <h3>Question in Slack</h3>
               <ul>
                 <li>Unclear if it's a bug, a known issue, or expected</li>
                 <li>Needs a product or team answer, not a ticket</li>
-                <li>Agent drafts the message → you approve → you post</li>
+                <li>Agent drafts → you approve → you post in the right channel (Part 2)</li>
               </ul>
             </div>
             <div class="channel" style="border-color:#c5d9f5;background:linear-gradient(180deg,#fff 0%, var(--blue-tint) 100%);">
@@ -2215,7 +2257,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide slide--cover" data-index="25" data-notes="Part 5: Dynamics + Cursor walkthrough, no Slack escalation. Emphasize approve-before-send. Next demo 3000392718 expected_behavior.">
+      <section class="slide slide--cover" data-index="26" data-notes="Part 5: Dynamics + Cursor walkthrough, no Slack escalation. Emphasize approve-before-send. Next demo 3000392718 expected_behavior.">
         <div class="cover-accent" aria-hidden="true"></div>
         <header class="slide__chrome">
           <span class="slide__eyebrow">End of Part 4</span>
@@ -2229,7 +2271,7 @@ Do not commit my API key to git.</div>
       </section>
 
       <!-- Part 5 -->
-      <section class="slide slide--cover" data-index="26" data-notes="Real walkthrough. Transcript cc1fb7c1-5d42-41ba-a1e7-fcc2a52e5367. No Slack/Jira — expected_behavior.">
+      <section class="slide slide--cover" data-index="27" data-notes="Real walkthrough. Transcript cc1fb7c1-5d42-41ba-a1e7-fcc2a52e5367. No Slack/Jira — expected_behavior.">
         <div class="cover-accent" aria-hidden="true"></div>
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Case 1</span>
@@ -2249,7 +2291,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide" data-index="27" data-notes="Read Dynamics emails yourself once — titles lie. Three tickets merged before this story; focus on master 3000392718.">
+      <section class="slide" data-index="28" data-notes="Read Dynamics emails yourself once — titles lie. Three tickets merged before this story; focus on master 3000392718.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Case 1 · Background</span>
           <span class="slide__index">1 / 6</span>
@@ -2269,7 +2311,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide" data-index="28" data-notes="Day 1: merge duplicates before investigation. CS can merge in UI, then one Cursor thread.">
+      <section class="slide" data-index="29" data-notes="Day 1: merge duplicates before investigation. CS can merge in UI, then one Cursor thread.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Case 1 · Flow 1</span>
           <span class="slide__index">2 / 6</span>
@@ -2299,7 +2341,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide" data-index="29" data-notes="Part 4 label here is incomplete_repro. Emphasize what we asked, not how you phrased the approval.">
+      <section class="slide" data-index="30" data-notes="Part 4 label here is incomplete_repro. Emphasize what we asked, not how you phrased the approval.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Case 1 · Flow 2</span>
           <span class="slide__index">3 / 6</span>
@@ -2329,7 +2371,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide" data-index="30" data-notes="Investigation backed expected_behavior — not a title-line guess. Draft stayed in chat until you steered Flow 4.">
+      <section class="slide" data-index="31" data-notes="Investigation backed expected_behavior — not a title-line guess. Draft stayed in chat until you steered Flow 4.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Case 1 · Flow 3</span>
           <span class="slide__index">4 / 6</span>
@@ -2360,7 +2402,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide" data-index="31" data-notes="CS caught wrong Media Manager UI path — key teaching moment. Final email Wed–Thu after doc research.">
+      <section class="slide" data-index="32" data-notes="CS caught wrong Media Manager UI path — key teaching moment. Final email Wed–Thu after doc research.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Case 1 · Flow 4</span>
           <span class="slide__index">5 / 6</span>
@@ -2390,7 +2432,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide" data-index="32" data-notes="Lab: devrel-investigate on case number. Transcript for facilitators only.">
+      <section class="slide" data-index="33" data-notes="Lab: devrel-investigate on case number. Transcript for facilitators only.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Case 1 · Outcome</span>
           <span class="slide__index">6 / 6</span>
@@ -2421,7 +2463,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide slide--cover" data-index="33" data-notes="Second walkthrough: education with Prode confirming what the docs do not say. Transcript 846390a6-877a-48dc-a5de-ff2bf33d3ec8.">
+      <section class="slide slide--cover" data-index="34" data-notes="Second walkthrough: education with Prode confirming what the docs do not say. Transcript 846390a6-877a-48dc-a5de-ff2bf33d3ec8.">
         <div class="cover-accent" aria-hidden="true"></div>
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Case 2</span>
@@ -2439,7 +2481,7 @@ Do not commit my API key to git.</div>
           <span class="is-here">5 · Live examples</span>
         </div>
       </section>
-      <section class="slide case-extra" data-index="34" data-notes="Andrea is technical, but the answer is plain education about preview vs release. A good example of 'not possible today' answered honestly.">
+      <section class="slide case-extra" data-index="35" data-notes="Andrea is technical, but the answer is plain education about preview vs release. A good example of 'not possible today' answered honestly.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Case 2 · Background</span>
           <span class="slide__index">1 / 5</span>
@@ -2459,7 +2501,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide case-extra" data-index="35" data-notes="Always check which site the case is about. Here the site ID the user typed was different from the site on the case.">
+      <section class="slide case-extra" data-index="36" data-notes="Always check which site the case is about. Here the site ID the user typed was different from the site on the case.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Case 2 · Flow 1</span>
           <span class="slide__index">2 / 5</span>
@@ -2487,7 +2529,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide case-extra" data-index="36" data-notes="Prode confirmed the details the docs didn't spell out: link access, expiry, live data. Prode text is for you; the reply is written in plain words.">
+      <section class="slide case-extra" data-index="37" data-notes="Prode confirmed the details the docs didn't spell out: link access, expiry, live data. Prode text is for you; the reply is written in plain words.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Case 2 · Flow 2</span>
           <span class="slide__index">3 / 5</span>
@@ -2514,7 +2556,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide case-extra" data-index="37" data-notes="Simple instructions to the agent: draft from all the info, then 'reply and set to waiting'.">
+      <section class="slide case-extra" data-index="38" data-notes="Simple instructions to the agent: draft from all the info, then 'reply and set to waiting'.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Case 2 · Flow 3</span>
           <span class="slide__index">4 / 5</span>
@@ -2541,7 +2583,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide case-extra" data-index="38" data-notes="Key line: only wix release changes what visitors see. Preview links are public to anyone with the link, use live data, and do not expire. Private preview = missing_capability: say so honestly, no fake ETA.">
+      <section class="slide case-extra" data-index="39" data-notes="Key line: only wix release changes what visitors see. Preview links are public to anyone with the link, use live data, and do not expire. Private preview = missing_capability: say so honestly, no fake ETA.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Case 2 · Outcome</span>
           <span class="slide__index">5 / 5</span>
@@ -2571,7 +2613,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide slide--cover" data-index="39" data-notes="Third walkthrough: keep asking the agent until you can explain it, then shape the reply to the user. Transcript 495f6984-fe35-40dd-96c3-c0d9ac956de0.">
+      <section class="slide slide--cover" data-index="40" data-notes="Third walkthrough: keep asking the agent until you can explain it, then shape the reply to the user. Transcript 495f6984-fe35-40dd-96c3-c0d9ac956de0.">
         <div class="cover-accent" aria-hidden="true"></div>
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Case 3</span>
@@ -2589,7 +2631,7 @@ Do not commit my API key to git.</div>
           <span class="is-here">5 · Live examples</span>
         </div>
       </section>
-      <section class="slide case-extra" data-index="40" data-notes="The original rep note was correct (automations don't run on a non-Wix form). The user then explained what she actually wanted.">
+      <section class="slide case-extra" data-index="41" data-notes="The original rep note was correct (automations don't run on a non-Wix form). The user then explained what she actually wanted.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Case 3 · Background</span>
           <span class="slide__index">1 / 6</span>
@@ -2609,7 +2651,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide case-extra" data-index="41" data-notes="Start by telling the agent what the user wants and what you already know. Include 'if that's even possible': let the agent say no.">
+      <section class="slide case-extra" data-index="42" data-notes="Start by telling the agent what the user wants and what you already know. Include 'if that's even possible': let the agent say no.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Case 3 · Flow 1</span>
           <span class="slide__index">2 / 6</span>
@@ -2627,7 +2669,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide case-extra" data-index="42" data-notes="This is the most important skill: keep asking until you can explain it yourself. The second question made the agent check the live site, which found the real cause.">
+      <section class="slide case-extra" data-index="43" data-notes="This is the most important skill: keep asking until you can explain it yourself. The second question made the agent check the live site, which found the real cause.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Case 3 · Flow 2</span>
           <span class="slide__index">3 / 6</span>
@@ -2651,7 +2693,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide case-extra" data-index="43" data-notes="Each request shaped the reply: level, AI prompt, length, and complete coverage of what her form actually has (many fields plus a file upload).">
+      <section class="slide case-extra" data-index="44" data-notes="Each request shaped the reply: level, AI prompt, length, and complete coverage of what her form actually has (many fields plus a file upload).">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Case 3 · Flow 3</span>
           <span class="slide__index">4 / 6</span>
@@ -2674,7 +2716,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide case-extra" data-index="44" data-notes="Answer the worries the user will have next: will I see it in Wix, and can I go back. Then send.">
+      <section class="slide case-extra" data-index="45" data-notes="Answer the worries the user will have next: will I see it in Wix, and can I go back. Then send.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Case 3 · Flow 4</span>
           <span class="slide__index">5 / 6</span>
@@ -2697,7 +2739,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide case-extra" data-index="45" data-notes="Show the shape of the email, not every word. The prompt shown here is shortened; the real one listed every phase, field, and the file upload.">
+      <section class="slide case-extra" data-index="46" data-notes="Show the shape of the email, not every word. The prompt shown here is shortened; the real one listed every phase, field, and the file upload.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 5 · Case 3 · The reply</span>
           <span class="slide__index">6 / 6</span>
@@ -2734,7 +2776,7 @@ FIELDS: name, email, phone, zip, product, quantity, customization, message, atta
         </div>
       </section>
 
-      <section class="slide slide--cover" data-index="46" data-notes="Part 6: worksheet + optional escalation cases 3000381725 / 3000381330 if time.">
+      <section class="slide slide--cover" data-index="47" data-notes="Part 6: worksheet + optional escalation cases 3000381725 / 3000381330 if time.">
         <div class="cover-accent" aria-hidden="true"></div>
         <header class="slide__chrome">
           <span class="slide__eyebrow">End of Part 5</span>
