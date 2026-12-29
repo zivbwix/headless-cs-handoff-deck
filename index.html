@@ -1776,7 +1776,7 @@
         </div>
       </section>
 
-      <section class="slide" data-index="10" data-notes="CC does not open Jira tickets. platform_bug: agent + Prode say whether it needs a Jira or a Slack question; DevRel files. Prode: save channel ID in agent chat. DNS = Domain/DNS route first.">
+      <section class="slide" data-index="10" data-notes="CC does not open Jira tickets. platform_bug: agent + Prode say whether it needs a Jira or a Slack question; if a Jira is needed, escalate to PSG / QA / DevRel. Prode: save channel ID in agent chat. DNS = Domain/DNS route first.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 2 · Slide 5</span>
           <span class="slide__index">5 / 6</span>
@@ -1810,8 +1810,8 @@
               <ul>
                 <li>Ask the agent: <strong>Jira needed, or a Slack question?</strong></li>
                 <li>Agent checks with Prode and shows the evidence: request IDs, URLs, timestamps, site type</li>
-                <li>Either way you post in Slack. <strong>DevRel opens any Jira</strong>.</li>
-                <li>Tell the user it was passed on <strong>only after</strong> you post</li>
+                <li>Jira needed? <strong>Escalate to PSG / QA / DevRel</strong>. Don't file it.</li>
+                <li>Tell the user it was passed on <strong>only after</strong> you post or escalate</li>
               </ul>
               <p style="margin-top:0.5rem;color:var(--ink-muted);font-size:0.8rem;"><strong>Not for:</strong> education, missing features (PREX/CCFR), or bugs without evidence.</p>
             </div>
@@ -1923,9 +1923,9 @@
             <div class="skill-item"><b>devrel-fire-console</b><span>Back-office RPCs (site, app, deploy)</span></div>
             <div class="skill-item"><b>devrel-root-cause</b><span>Request ID → Grafana, then RC last resort</span></div>
             <div class="skill-item"><b>devrel-search-jira</b><span>Check for known bugs (read only)</span></div>
-            <div class="skill-item"><b>devrel-ccbug</b><span>Installed with the bundle · you don't file</span></div>
-            <div class="skill-item"><b>devrel-prex</b><span>Installed with the bundle · you don't file</span></div>
-            <div class="skill-item"><b>devrel-ccfr</b><span>Installed with the bundle · you don't file</span></div>
+            <div class="skill-item"><b>devrel-ccbug</b><span>Installed with the bundle · escalate, don't file</span></div>
+            <div class="skill-item"><b>devrel-prex</b><span>Installed with the bundle · escalate, don't file</span></div>
+            <div class="skill-item"><b>devrel-ccfr</b><span>Installed with the bundle · escalate, don't file</span></div>
           </div>
         </div>
       </section>
@@ -2131,7 +2131,7 @@ Do not commit my API key to git.</div>
             </div>
             <div class="class-item class-item--esc" style="grid-column:1/-1;">
               <b>missing_capability</b>
-              <span class="class-action">→ Explain · flag in Slack if it should be tracked (no PREX / CCFR from you)</span>
+              <span class="class-action">→ Explain · needs a ticket? Escalate to PSG / QA / DevRel</span>
               <span class="eg">Not a bug — the product cannot do what they want yet.</span>
             </div>
           </div>
@@ -2199,11 +2199,11 @@ Do not commit my API key to git.</div>
           <div class="acts" style="margin-top:0.35rem;">
             <div class="act act--esc">
               <b><code>platform_bug</code></b>
-              <span>Should work but fails with <strong>evidence</strong> (logs, request ID, repro). Agent and Prode say: Jira needed, or a Slack question. You don't file.</span>
+              <span>Should work but fails with <strong>evidence</strong> (logs, request ID, repro). Agent and Prode say: Jira needed, or a Slack question. Jira needed → escalate to PSG / QA / DevRel; don't file.</span>
             </div>
             <div class="act">
               <b><code>missing_capability</code></b>
-              <span>Valid wish, not broken behavior. Explain honestly; no fake ETA unless product confirms. Flag in Slack if it should be tracked.</span>
+              <span>Valid wish, not broken behavior. Explain honestly; no fake ETA unless product confirms. Needs a ticket? Escalate to PSG / QA / DevRel; don't file.</span>
             </div>
           </div>
           <p class="banner banner--warn" style="margin-top:0.5rem;font-size:0.8rem;">
@@ -2212,7 +2212,7 @@ Do not commit my API key to git.</div>
         </div>
       </section>
 
-      <section class="slide" data-index="25" data-notes="CC never opens Jira tickets (CC Bug, PREX, CCFR), and never lets the agent file one. On platform_bug, ask the agent to check with Prode and say: Jira needed, or a Slack question? Either way the path is Slack; DevRel opens any Jira.">
+      <section class="slide" data-index="25" data-notes="CC never opens Jira tickets (CC Bug, PREX, CCFR), and never lets the agent file one. On platform_bug, ask the agent to check with Prode and say: Jira needed, or a Slack question? Slack question: post in #wix-headless. Jira needed: escalate to PSG / QA / DevRel; they open it.">
         <header class="slide__chrome">
           <span class="slide__eyebrow">Part 4 · Slide 5</span>
           <span class="slide__index">5 / 5</span>
@@ -2243,11 +2243,11 @@ Do not commit my API key to git.</div>
             </div>
             <div class="channel" style="border-color:#c5d9f5;background:linear-gradient(180deg,#fff 0%, var(--blue-tint) 100%);">
               <p class="when">Agent + Prode say: needs a Jira</p>
-              <h3>Flag it, don't file it</h3>
+              <h3>Escalate to PSG / QA / DevRel</h3>
               <ul>
-                <li>Post in <code>#wix-headless</code>: case summary, evidence, “agent recommends a Jira”</li>
+                <li><strong>Don't file the Jira.</strong> Escalate with the case summary and “agent recommends a Jira”</li>
                 <li>Evidence: request IDs, URLs, timestamps, site type</li>
-                <li>DevRel opens the Jira. Tell the user it was passed on only after you post.</li>
+                <li>They open the Jira. Tell the user it was passed on only after you escalate.</li>
               </ul>
             </div>
           </div>
